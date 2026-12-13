@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delta Key — Discord で key を発行するボット</title>
+<meta name="description" content="認証ページの URL から key を発行する Discord ボット。スラッシュコマンドだけで完結します。">
+<meta property="og:title" content="Delta Key">
+<meta property="og:description" content="認証ページの URL から key を発行する Discord ボット。">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="index.html">Delta Key</a>
+    <a href="index.html" aria-current="page">概要</a>
+    <a href="terms.html">利用規約</a>
+    <a href="privacy.html">プライバシー</a>
+  </nav>
+</header>
+
+<main>
+  <h1>URL を貼るだけで key が出ます</h1>
+  <p class="lead">認証ページのリンクを渡すと、ボットがページの check を消化して key を DM で返します。ブラウザの操作は不要です。</p>
+
+  <a class="btn" href="https://discord.com/oauth2/authorize?client_id=YOUR_CLIENT_ID&scope=bot+applications.commands&permissions=18432">サーバーに招待する</a>
+
+  <h2>使い方</h2>
+  <div class="card">
+    <h3>1. URL を持っている場合</h3>
+    <pre><code>/bypass url:https://auth.platorelay.com/a?d=...</code></pre>
+    <p>認証ページの URL をそのまま貼ってください。結果は DM に届きます。</p>
+
+    <h3>2. URL を持っていない場合</h3>
+    <pre><code>/newlink service:android</code></pre>
+    <p>新しいリンクをボット側で用意して、そのまま取得します。<code>service</code> は <code>android</code> か <code>ios</code> です。</p>
+
+    <h3>3. 失敗したとき</h3>
+    <pre><code>/retry</code></pre>
+    <p>直前に使った ticket で再試行します。<code>/timing</code> で現在の待ち間隔を確認できます。</p>
+  </div>
+
+  <h2>コマンド</h2>
+  <ul>
+    <li><code>/bypass</code> — URL から key を発行</li>
+    <li><code>/newlink</code> — 新規リンクから key を発行</li>
+    <li><code>/retry</code> — 直前の ticket で再試行</li>
+    <li><code>/timing</code> — 学習中の待ち間隔を表示</li>
+  </ul>
+
+  <h2>注意</h2>
+  <ul>
+    <li>key の有効期限は発行元の仕様に従います。ボット側では延長できません。</li>
+    <li>DM を受け取れる設定にしておいてください。サーバーの DM を閉じていると届きません。</li>
+    <li>短時間の連続実行はレート制限にかかります。少し待ってから <code>/retry</code> してください。</li>
+    <li>本ボットは非公式です。Discord および発行元とは関係ありません。</li>
+  </ul>
+
+  <h2>リンク</h2>
+  <ul>
+    <li><a href="terms.html">利用規約</a></li>
+    <li><a href="privacy.html">プライバシーポリシー</a></li>
+  </ul>
+</main>
+
+<footer>
+  <p>Delta Key は非公式のサードパーティ製ボットです。</p>
+  <p><a href="terms.html">利用規約</a> ・ <a href="privacy.html">プライバシーポリシー</a></p>
+</footer>
+</body>
+</html>
