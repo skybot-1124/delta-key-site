@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー — Delta Key</title>
+<meta name="description" content="Delta Key のプライバシーポリシー。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="index.html">Delta Key</a>
+    <a href="index.html">概要</a>
+    <a href="terms.html">利用規約</a>
+    <a href="privacy.html" aria-current="page">プライバシー</a>
+  </nav>
+</header>
+
+<main>
+  <h1>プライバシーポリシー</h1>
+  <p class="meta">制定日: 2026年12月13日 ／ 最終改定日: 2026年12月13日</p>
+
+  <p>本ポリシーは、Discord ボット「Delta Key」（以下「本ボット」）が取り扱う情報を定めるものです。</p>
+
+  <h2>1. 取得する情報</h2>
+  <ol>
+    <li><strong>Discord ユーザー ID</strong> — DM の送信先の特定、クールダウン管理に使用します。</li>
+    <li><strong>認証ページの URL および ticket</strong> — key の取得に使用します。</li>
+    <li><strong>取得した key</strong> — DM での送信に使用します。</li>
+    <li><strong>コマンド実行時刻・実行結果</strong> — レート制限の制御と不具合調査に使用します。</li>
+  </ol>
+
+  <h2>2. 取得しない情報</h2>
+  <ul>
+    <li>メールアドレス、パスワード、Discord アカウントのログイン情報</li>
+    <li>メッセージ本文の全履歴（コマンド引数として渡された URL を除く）</li>
+    <li>音声、カメラ、位置情報</li>
+  </ul>
+
+  <h2>3. 保存場所と保存期間</h2>
+  <ol>
+    <li>URL・ticket・key は、ボットのメモリ上にのみ保持します。ボットの再起動で消去されます。</li>
+    <li>チェックポイント間の待ち間隔の学習値のみ、ボットのファイル上に保存します。個人を識別する情報は含みません。</li>
+    <li>ログは障害調査のため最大 14 日間保持し、その後削除します。</li>
+  </ol>
+
+  <h2>4. 利用目的</h2>
+  <ul>
+    <li>key の取得および送信</li>
+    <li>レート制限・クールダウンの制御</li>
+    <li>不具合の再現と修正</li>
+    <li>規約違反の利用の検知</li>
+  </ul>
+
+  <h2>5. 第三者提供</h2>
+  <ol>
+    <li>取得した情報は、原則として第三者に提供しません。</li>
+    <li>key の取得のため、URL・ticket は発行元のサーバーに送信されます。発行元での取り扱いは発行元のポリシーに従います。</li>
+    <li>法令に基づく開示請求があった場合、必要最小限の範囲で提供することがあります。</li>
+  </ol>
+
+  <h2>6. 委託・国外処理</h2>
+  <p>本ボットは Discord 上で動作するため、情報は Discord のサーバー（国外を含む）を経由します。また、ボットのホスティング事業者のサーバー上で処理されます。</p>
+
+  <h2>7. Cookie および解析</h2>
+  <p>本サイトは Cookie を使用せず、アクセス解析ツールも導入していません。GitHub Pages の配信に伴う技術的なログは GitHub のポリシーに従います。</p>
+
+  <h2>8. 開示・訂正・削除</h2>
+  <p>利用者は、自己に関する情報の開示・訂正・削除を請求できます。下記の連絡先へ、Discord ユーザー ID を添えてご連絡ください。本人確認のうえ、合理的な期間内に対応します。メモリ上にしか保持しない情報は、再起動後は復元できません。</p>
+
+  <h2>9. 安全管理</h2>
+  <p>取得した情報へのアクセスは運営者に限定し、ボットのトークンや設定値は公開リポジトリに含めない運用とします。</p>
+
+  <h2>10. 未成年の利用</h2>
+  <p>未成年者が利用する場合、必要に応じて保護者の同意を得てください。</p>
+
+  <h2>11. ポリシーの変更</h2>
+  <p>本ポリシーは必要に応じて変更されます。変更後の内容は本ページに掲載した時点で適用されます。</p>
+
+  <h2>12. 連絡先</h2>
+  <p>運営者: Delta Key 運営 ／ <a href="mailto:delta-key@example.com">delta-key@example.com</a></p>
+</main>
+
+<footer>
+  <p><a href="index.html">概要</a> ・ <a href="terms.html">利用規約</a></p>
+</footer>
+</body>
+</html>
